@@ -1,7 +1,7 @@
 {
   "season_label": "2026–27",
   "season_slug": "20262027",
-  "generated_at": "2026-11-29T14:40:52.334-05:00",
+  "generated_at": "2026-11-30T19:36:34.773-05:00",
   "source_url": "https://www.nhl.com/bruins/schedule",
   "games": [
     {
@@ -365,7 +365,7 @@
       "opponent_name": "Canucks",
       "is_home": true,
       "venue": "TD Garden",
-      "game_state": "FUT",
+      "game_state": "OFF",
       "tv_networks": [
         "NESN"
       ]
