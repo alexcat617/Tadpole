@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:42:56.723-05:00",
+  "generated_at": "2026-12-03T09:05:12.925-05:00",
   "region_label": "Seacoast NH / southern ME (Dover pilot)",
   "sessions": [
     {
@@ -18,7 +18,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-15T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -36,7 +36,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-16T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -54,7 +54,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-17T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -72,7 +72,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-19T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -90,7 +90,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-20T153000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -108,7 +108,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-22T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -126,7 +126,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-23T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -144,7 +144,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-24T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -162,7 +162,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-26T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -180,7 +180,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-27T153000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -198,7 +198,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-29T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -216,7 +216,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-09-30T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -234,7 +234,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-01T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -252,7 +252,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-03T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -270,7 +270,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-04T153000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -288,7 +288,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-06T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -306,7 +306,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-07T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -324,7 +324,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-08T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -342,7 +342,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-10T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -360,7 +360,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-11T153000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -378,7 +378,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-12T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -396,7 +396,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-13T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -414,7 +414,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-14T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -432,7 +432,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-15T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -450,7 +450,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-20T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -468,7 +468,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-21T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -486,7 +486,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-22T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -504,7 +504,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-24T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -522,7 +522,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-25T153000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -540,7 +540,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-27T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -558,7 +558,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-28T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -576,7 +576,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-29T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -594,7 +594,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-10-31T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-01T140000000-0500-public_skate-recreational",
@@ -611,7 +611,7 @@
       },
       "raw_label": "Rec Public Skate 2-3:20pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -630,7 +630,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-01T153000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-02T100000000-0500-public_skate-instructional",
@@ -647,7 +647,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -665,7 +665,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -684,7 +684,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-03T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-04T100000000-0500-public_skate-instructional",
@@ -701,7 +701,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -719,7 +719,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -738,7 +738,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -757,7 +757,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-04T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-05T100000000-0500-public_skate-instructional",
@@ -774,7 +774,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -792,7 +792,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -811,7 +811,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -830,7 +830,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-05T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-06T100000000-0500-public_skate-instructional",
@@ -847,7 +847,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -865,7 +865,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -884,7 +884,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -902,7 +902,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -921,7 +921,7 @@
       },
       "raw_label": "Rec Public Skate 2-3:20pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -940,7 +940,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-08T153000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-09T100000000-0500-public_skate-instructional",
@@ -957,7 +957,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -975,7 +975,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -993,7 +993,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1011,7 +1011,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1030,7 +1030,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1049,7 +1049,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-10T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-11T090000000-0500-stick_puck-parent_tot",
@@ -1066,7 +1066,7 @@
       },
       "raw_label": "PARENT/TOT 9-10:20am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1085,7 +1085,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1103,7 +1103,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1122,7 +1122,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1141,7 +1141,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-11T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-12T100000000-0500-public_skate-instructional",
@@ -1158,7 +1158,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1176,7 +1176,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1195,7 +1195,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1214,7 +1214,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-12T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-13T100000000-0500-public_skate-instructional",
@@ -1231,7 +1231,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1249,7 +1249,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1268,7 +1268,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1286,7 +1286,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1306,7 +1306,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-14T180000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-15T140000000-0500-public_skate-recreational",
@@ -1323,7 +1323,7 @@
       },
       "raw_label": "Rec Public Skate 2-3:20pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1341,7 +1341,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1359,7 +1359,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1377,7 +1377,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1395,7 +1395,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1414,7 +1414,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1433,7 +1433,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-17T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-18T100000000-0500-public_skate-instructional",
@@ -1450,7 +1450,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1468,7 +1468,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1487,7 +1487,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1506,7 +1506,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-18T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-19T100000000-0500-public_skate-instructional",
@@ -1523,7 +1523,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1541,7 +1541,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1560,7 +1560,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1579,7 +1579,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-19T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-20T100000000-0500-public_skate-instructional",
@@ -1596,7 +1596,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1614,7 +1614,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1633,7 +1633,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1651,7 +1651,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1671,7 +1671,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-21T180000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -1689,7 +1689,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-22T130000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-22T140000000-0500-public_skate-recreational",
@@ -1706,7 +1706,7 @@
       },
       "raw_label": "Rec Public Skate 2-3:20pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1724,7 +1724,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1742,7 +1742,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1760,7 +1760,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1778,7 +1778,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1797,7 +1797,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1816,7 +1816,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-24T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-25T090000000-0500-stick_puck-parent_tot",
@@ -1833,7 +1833,7 @@
       },
       "raw_label": "PARENT/TOT 9-10:20am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1852,7 +1852,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1870,7 +1870,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -1889,7 +1889,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -1908,7 +1908,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-25T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -1926,7 +1926,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-25T193000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -1944,7 +1944,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-27T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -1962,7 +1962,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-28T180000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -1980,7 +1980,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-11-29T130000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-11-30T100000000-0500-public_skate-instructional",
@@ -1997,7 +1997,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2015,7 +2015,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/November-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2033,7 +2033,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2051,7 +2051,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -2070,25 +2070,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-01T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-01T12:00:00.000-05:00",
-      "ends_at": "2026-12-01T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=1&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2107,25 +2089,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-01T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-01T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-01T14:00:00.000-05:00",
-      "ends_at": "2026-12-01T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=1&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-02T100000000-0500-public_skate-instructional",
@@ -2142,7 +2106,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2160,7 +2124,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -2179,25 +2143,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-02T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-02T12:00:00.000-05:00",
-      "ends_at": "2026-12-02T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=2&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2216,25 +2162,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-02T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-02T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-02T14:00:00.000-05:00",
-      "ends_at": "2026-12-02T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=2&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-03T100000000-0500-public_skate-instructional",
@@ -2251,7 +2179,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2269,7 +2197,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -2288,25 +2216,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-03T120000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-03T12:00:00.000-05:00",
-      "ends_at": "2026-12-03T13:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591587783?dy=3&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2325,25 +2235,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-03T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-03T140000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-03T14:00:00.000-05:00",
-      "ends_at": "2026-12-03T15:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587779?dy=3&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-04T100000000-0500-public_skate-instructional",
@@ -2360,7 +2252,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2378,7 +2270,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -2397,61 +2289,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-04T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-04T12:00:00.000-05:00",
-      "ends_at": "2026-12-04T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=4&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-04T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-04T14:00:00.000-05:00",
-      "ends_at": "2026-12-04T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=4&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-04T200000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-04T20:00:00.000-05:00",
-      "ends_at": "2026-12-04T21:30:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "FUN SKATE - TEEN",
-      "source_url": "https://www.churchillrink.org/event/show/591587812?dy=4&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2469,45 +2307,9 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-05T131500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-05T13:15:00.000-05:00",
-      "ends_at": "2026-12-05T14:45:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591587844?dy=5&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-05T174500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-05T17:45:00.000-05:00",
-      "ends_at": "2026-12-05T18:45:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "FUN SKATE - FAMILY",
-      "source_url": "https://www.churchillrink.org/event/show/591587847?dy=5&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
     },
     {
       "rink_id": "rochester-arena",
@@ -2525,61 +2327,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-05T180000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-05T190000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-05T19:00:00.000-05:00",
-      "ends_at": "2026-12-05T20:00:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "POND HOCKEY, ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587850?dy=5&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-05T201500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-05T20:15:00.000-05:00",
-      "ends_at": "2026-12-05T21:45:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "FUN SKATE - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587853?dy=5&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-06T090000000-0500-stick_puck-adult_stick",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "adult_stick",
-      "starts_at": "2026-12-06T09:00:00.000-05:00",
-      "ends_at": "2026-12-06T10:15:00.000-05:00",
-      "price": {
-        "summary": "$12 admission",
-        "amount_cents": 1200,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "ADULT PICK UP HOCKEY",
-      "source_url": "https://www.churchillrink.org/event/show/591587885?dy=6&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -2597,25 +2345,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-06T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-06T134500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-06T13:45:00.000-05:00",
-      "ends_at": "2026-12-06T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591587904?dy=6&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-06T140000000-0500-public_skate-recreational",
@@ -2632,25 +2362,7 @@
       },
       "raw_label": "Rec Public Skate 2-3:20pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-06T153000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-06T15:30:00.000-05:00",
-      "ends_at": "2026-12-06T16:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591588034?dy=6&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2668,7 +2380,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2686,43 +2398,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-07T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-07T12:00:00.000-05:00",
-      "ends_at": "2026-12-07T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=7&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-07T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-07T14:00:00.000-05:00",
-      "ends_at": "2026-12-07T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=7&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2740,7 +2416,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2758,7 +2434,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -2777,25 +2453,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-08T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-08T12:00:00.000-05:00",
-      "ends_at": "2026-12-08T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=8&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2814,25 +2472,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-08T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-08T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-08T14:00:00.000-05:00",
-      "ends_at": "2026-12-08T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=8&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-09T100000000-0500-public_skate-instructional",
@@ -2849,7 +2489,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2867,7 +2507,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -2886,25 +2526,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-09T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-09T12:00:00.000-05:00",
-      "ends_at": "2026-12-09T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=9&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2923,25 +2545,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-09T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-09T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-09T14:00:00.000-05:00",
-      "ends_at": "2026-12-09T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=9&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-10T100000000-0500-public_skate-instructional",
@@ -2958,7 +2562,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -2976,7 +2580,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -2995,25 +2599,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-10T120000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-10T12:00:00.000-05:00",
-      "ends_at": "2026-12-10T13:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591587783?dy=10&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3032,25 +2618,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-10T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-10T140000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-10T14:00:00.000-05:00",
-      "ends_at": "2026-12-10T15:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587779?dy=10&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-11T100000000-0500-public_skate-instructional",
@@ -3067,7 +2635,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3085,7 +2653,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -3104,61 +2672,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-11T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-11T12:00:00.000-05:00",
-      "ends_at": "2026-12-11T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=11&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-11T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-11T14:00:00.000-05:00",
-      "ends_at": "2026-12-11T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=11&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-11T200000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-11T20:00:00.000-05:00",
-      "ends_at": "2026-12-11T21:30:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "FUN SKATE - TEEN",
-      "source_url": "https://www.churchillrink.org/event/show/591587812?dy=11&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3176,7 +2690,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -3196,97 +2710,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-12T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-12T131500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-12T13:15:00.000-05:00",
-      "ends_at": "2026-12-12T14:45:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591587844?dy=12&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-12T174500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-12T17:45:00.000-05:00",
-      "ends_at": "2026-12-12T18:45:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "FUN SKATE - FAMILY",
-      "source_url": "https://www.churchillrink.org/event/show/591587847?dy=12&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-12T190000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-12T19:00:00.000-05:00",
-      "ends_at": "2026-12-12T20:00:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "POND HOCKEY, ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587850?dy=12&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-12T201500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-12T20:15:00.000-05:00",
-      "ends_at": "2026-12-12T21:45:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "FUN SKATE - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587853?dy=12&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-13T090000000-0500-stick_puck-adult_stick",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "adult_stick",
-      "starts_at": "2026-12-13T09:00:00.000-05:00",
-      "ends_at": "2026-12-13T10:15:00.000-05:00",
-      "price": {
-        "summary": "$12 admission",
-        "amount_cents": 1200,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "ADULT PICK UP HOCKEY",
-      "source_url": "https://www.churchillrink.org/event/show/591587885?dy=13&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -3304,43 +2728,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-13T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-13T134500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-13T13:45:00.000-05:00",
-      "ends_at": "2026-12-13T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591587904?dy=13&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-13T153000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-13T15:30:00.000-05:00",
-      "ends_at": "2026-12-13T16:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591588034?dy=13&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-14T100000000-0500-public_skate-instructional",
@@ -3357,7 +2745,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3375,43 +2763,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-14T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-14T12:00:00.000-05:00",
-      "ends_at": "2026-12-14T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=14&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-14T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-14T14:00:00.000-05:00",
-      "ends_at": "2026-12-14T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=14&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3429,7 +2781,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3447,7 +2799,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -3466,25 +2818,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-15T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-15T12:00:00.000-05:00",
-      "ends_at": "2026-12-15T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=15&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3503,25 +2837,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-15T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-15T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-15T14:00:00.000-05:00",
-      "ends_at": "2026-12-15T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=15&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-16T100000000-0500-public_skate-instructional",
@@ -3538,7 +2854,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3556,7 +2872,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -3575,25 +2891,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-16T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-16T12:00:00.000-05:00",
-      "ends_at": "2026-12-16T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=16&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3612,25 +2910,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-16T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-16T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-16T14:00:00.000-05:00",
-      "ends_at": "2026-12-16T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=16&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-17T100000000-0500-public_skate-instructional",
@@ -3647,7 +2927,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3665,7 +2945,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -3684,7 +2964,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3702,7 +2982,7 @@
       },
       "raw_label": "PUBLIC SKATING",
       "source_url": "https://www.churchillrink.org/event/show/591587783",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "medium"
     },
     {
@@ -3721,7 +3001,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-17T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "churchill-rink-durham-2026-12-17T140000000-0500-stick_puck-all_ages",
@@ -3738,7 +3018,7 @@
       },
       "raw_label": "STICK & PUCK - ALL AGES",
       "source_url": "https://www.churchillrink.org/event/show/591587779",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "medium"
     },
     {
@@ -3756,7 +3036,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -3774,7 +3054,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -3793,44 +3073,8 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-18T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-18T12:00:00.000-05:00",
-      "ends_at": "2026-12-18T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "medium"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-18T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-18T14:00:00.000-05:00",
-      "ends_at": "2026-12-18T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "medium"
     },
     {
       "id": "churchill-rink-durham-2026-12-18T200000000-0500-public_skate-recreational",
@@ -3847,7 +3091,7 @@
       },
       "raw_label": "FUN SKATE - TEEN",
       "source_url": "https://www.churchillrink.org/event/show/591587812",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "medium"
     },
     {
@@ -3865,7 +3109,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -3884,7 +3128,7 @@
       },
       "raw_label": "PUBLIC SKATING",
       "source_url": "https://www.churchillrink.org/event/show/591587844",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "medium"
     },
     {
@@ -3902,7 +3146,7 @@
       },
       "raw_label": "FUN SKATE - FAMILY",
       "source_url": "https://www.churchillrink.org/event/show/591587847",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "medium"
     },
     {
@@ -3920,7 +3164,7 @@
       },
       "raw_label": "POND HOCKEY, ALL AGES",
       "source_url": "https://www.churchillrink.org/event/show/591587850",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "medium"
     },
     {
@@ -3939,7 +3183,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-19T193000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "churchill-rink-durham-2026-12-19T201500000-0500-public_skate-recreational",
@@ -3956,26 +3200,8 @@
       },
       "raw_label": "FUN SKATE - ALL AGES",
       "source_url": "https://www.churchillrink.org/event/show/591587853",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "medium"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-20T090000000-0500-stick_puck-adult_stick",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "adult_stick",
-      "starts_at": "2026-12-20T09:00:00.000-05:00",
-      "ends_at": "2026-12-20T10:15:00.000-05:00",
-      "price": {
-        "summary": "$12 admission",
-        "amount_cents": 1200,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "ADULT PICK UP HOCKEY",
-      "source_url": "https://www.churchillrink.org/event/show/591587885?dy=20&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
     },
     {
       "rink_id": "rochester-arena",
@@ -3993,7 +3219,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-20T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "churchill-rink-durham-2026-12-20T134500000-0500-public_skate-recreational",
@@ -4010,7 +3236,7 @@
       },
       "raw_label": "PUBLIC SKATING",
       "source_url": "https://www.churchillrink.org/event/show/591587904",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "medium"
     },
     {
@@ -4028,7 +3254,7 @@
       },
       "raw_label": "Rec Public Skate 2-3:20pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4046,7 +3272,7 @@
       },
       "raw_label": "STICK & PUCK - ALL AGES",
       "source_url": "https://www.churchillrink.org/event/show/591588034",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "medium"
     },
     {
@@ -4064,7 +3290,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4082,7 +3308,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4099,9 +3325,9 @@
         "is_free": false
       },
       "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=21&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "source_url": "https://www.churchillrink.org/event/show/591587771",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
+      "confidence": "medium"
     },
     {
       "id": "churchill-rink-durham-2026-12-21T140000000-0500-public_skate-recreational",
@@ -4117,9 +3343,9 @@
         "is_free": false
       },
       "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=21&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "source_url": "https://www.churchillrink.org/event/show/590923592",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
+      "confidence": "medium"
     },
     {
       "id": "dover-arena-2026-12-22T100000000-0500-public_skate-instructional",
@@ -4136,7 +3362,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4154,7 +3380,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -4173,25 +3399,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-22T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-22T12:00:00.000-05:00",
-      "ends_at": "2026-12-22T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=22&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4210,25 +3418,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-22T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-22T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-22T14:00:00.000-05:00",
-      "ends_at": "2026-12-22T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=22&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-23T100000000-0500-public_skate-instructional",
@@ -4245,7 +3435,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4263,7 +3453,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -4282,25 +3472,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-23T120000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-23T12:00:00.000-05:00",
-      "ends_at": "2026-12-23T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587771?dy=23&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4319,25 +3491,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-23T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-23T140000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-23T14:00:00.000-05:00",
-      "ends_at": "2026-12-23T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/590923592?dy=23&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-24T100000000-0500-public_skate-instructional",
@@ -4354,25 +3508,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-24T103000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-24T10:30:00.000-05:00",
-      "ends_at": "2026-12-24T11:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591587797",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4390,7 +3526,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -4409,25 +3545,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-24T120000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-24T12:00:00.000-05:00",
-      "ends_at": "2026-12-24T13:30:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591587802",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4446,43 +3564,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-24T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-24T133000000-0500-stick_puck-drop_in",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "drop_in",
-      "starts_at": "2026-12-24T13:30:00.000-05:00",
-      "ends_at": "2026-12-24T23:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "CLOSED FOR CHRISTMAS EVE",
-      "source_url": "https://www.churchillrink.org/event/show/591587806",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-25T090000000-0500-stick_puck-drop_in",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "drop_in",
-      "starts_at": "2026-12-25T09:00:00.000-05:00",
-      "ends_at": "2026-12-25T21:00:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "CLOSED - CHRISTMAS DAY",
-      "source_url": "https://www.churchillrink.org/event/show/591587804",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -4500,115 +3582,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-26T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-26T131500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-26T13:15:00.000-05:00",
-      "ends_at": "2026-12-26T14:45:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591588063?dy=26&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-26T174500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-26T17:45:00.000-05:00",
-      "ends_at": "2026-12-26T18:45:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "FUN SKATE - FAMILY",
-      "source_url": "https://www.churchillrink.org/event/show/591588064?dy=26&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-26T190000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-26T19:00:00.000-05:00",
-      "ends_at": "2026-12-26T20:00:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "POND HOCKEY, ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591588065?dy=26&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-26T201500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-26T20:15:00.000-05:00",
-      "ends_at": "2026-12-26T21:45:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "FUN SKATE - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591588066?dy=26&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-27T090000000-0500-stick_puck-adult_stick",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "adult_stick",
-      "starts_at": "2026-12-27T09:00:00.000-05:00",
-      "ends_at": "2026-12-27T10:15:00.000-05:00",
-      "price": {
-        "summary": "$12 admission",
-        "amount_cents": 1200,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "ADULT PICK UP HOCKEY",
-      "source_url": "https://www.churchillrink.org/event/show/591588069?dy=27&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-27T134500000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-27T13:45:00.000-05:00",
-      "ends_at": "2026-12-27T15:15:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591588071?dy=27&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-27T140000000-0500-public_skate-recreational",
@@ -4625,25 +3599,7 @@
       },
       "raw_label": "Rec Public Skate 2-3:20pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-27T153000000-0500-stick_puck-all_ages",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "all_ages",
-      "starts_at": "2026-12-27T15:30:00.000-05:00",
-      "ends_at": "2026-12-27T16:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "STICK & PUCK - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591588073?dy=27&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4661,25 +3617,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-28T103000000-0500-stick_puck-grade_8_and_below",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "grade_8_and_below",
-      "starts_at": "2026-12-28T10:30:00.000-05:00",
-      "ends_at": "2026-12-28T11:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "8TH GRADE & BELOW STICK & PUCK",
-      "source_url": "https://www.churchillrink.org/event/show/591588037?dy=28&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4697,43 +3635,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-28T120000000-0500-stick_puck-drop_in",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "drop_in",
-      "starts_at": "2026-12-28T12:00:00.000-05:00",
-      "ends_at": "2026-12-28T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "HIGH SCHOOL & OLDER STICK & PUCK",
-      "source_url": "https://www.churchillrink.org/event/show/591588039?dy=28&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-28T133000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-28T13:30:00.000-05:00",
-      "ends_at": "2026-12-28T15:00:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591588061?dy=28&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4751,25 +3653,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-29T103000000-0500-stick_puck-grade_8_and_below",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "grade_8_and_below",
-      "starts_at": "2026-12-29T10:30:00.000-05:00",
-      "ends_at": "2026-12-29T11:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "8TH GRADE & BELOW STICK & PUCK",
-      "source_url": "https://www.churchillrink.org/event/show/591588037?dy=29&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4787,7 +3671,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -4806,25 +3690,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-29T120000000-0500-stick_puck-drop_in",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "drop_in",
-      "starts_at": "2026-12-29T12:00:00.000-05:00",
-      "ends_at": "2026-12-29T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "HIGH SCHOOL & OLDER STICK & PUCK",
-      "source_url": "https://www.churchillrink.org/event/show/591588039?dy=29&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4843,25 +3709,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-29T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-29T133000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-29T13:30:00.000-05:00",
-      "ends_at": "2026-12-29T15:00:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591588061?dy=29&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-30T100000000-0500-public_skate-instructional",
@@ -4878,25 +3726,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-30T103000000-0500-stick_puck-grade_8_and_below",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "grade_8_and_below",
-      "starts_at": "2026-12-30T10:30:00.000-05:00",
-      "ends_at": "2026-12-30T11:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "8TH GRADE & BELOW STICK & PUCK",
-      "source_url": "https://www.churchillrink.org/event/show/591588037?dy=30&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4914,25 +3744,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-30T120000000-0500-stick_puck-drop_in",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "drop_in",
-      "starts_at": "2026-12-30T12:00:00.000-05:00",
-      "ends_at": "2026-12-30T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "HIGH SCHOOL & OLDER STICK & PUCK",
-      "source_url": "https://www.churchillrink.org/event/show/591588039?dy=30&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -4951,25 +3763,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-30T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-30T133000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
-      "activity": "public_skate",
-      "subtype": "recreational",
-      "starts_at": "2026-12-30T13:30:00.000-05:00",
-      "ends_at": "2026-12-30T15:00:00.000-05:00",
-      "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "PUBLIC SKATING",
-      "source_url": "https://www.churchillrink.org/event/show/591588061?dy=30&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "id": "dover-arena-2026-12-31T100000000-0500-public_skate-instructional",
@@ -4986,25 +3780,7 @@
       },
       "raw_label": "Instructional PS 10-11:50am",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-31T103000000-0500-stick_puck-grade_8_and_below",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "grade_8_and_below",
-      "starts_at": "2026-12-31T10:30:00.000-05:00",
-      "ends_at": "2026-12-31T11:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "8TH GRADE & BELOW STICK & PUCK",
-      "source_url": "https://www.churchillrink.org/event/show/591588037?dy=31&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -5022,7 +3798,7 @@
       },
       "raw_label": "ADULT STICK 11:30a-12:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-Stick-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high",
       "stick_fee_legend": "Stick practice fees at Dover (this calendar): youth stick $8, parent/tot $8 per skater, adult stick $12."
     },
@@ -5041,25 +3817,7 @@
       },
       "raw_label": "Rec Public Skate 12-1:50pm",
       "source_url": "http://dover.nh.gov/Assets/government/city-operations/2document/recreation/ice-arena/Dec-PS-26.pdf",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-31T120000000-0500-stick_puck-drop_in",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "drop_in",
-      "starts_at": "2026-12-31T12:00:00.000-05:00",
-      "ends_at": "2026-12-31T13:15:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "HIGH SCHOOL & OLDER STICK & PUCK",
-      "source_url": "https://www.churchillrink.org/event/show/591588039?dy=31&mth=12&yr=2026",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00",
       "confidence": "high"
     },
     {
@@ -5078,43 +3836,25 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2026-12-31T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
-      "id": "churchill-rink-durham-2026-12-31T133000000-0500-public_skate-recreational",
-      "rink_id": "churchill-rink-durham",
+      "rink_id": "rochester-arena",
       "activity": "public_skate",
       "subtype": "recreational",
-      "starts_at": "2026-12-31T13:30:00.000-05:00",
-      "ends_at": "2026-12-31T15:00:00.000-05:00",
+      "starts_at": "2027-01-01T12:00:00.000-05:00",
+      "ends_at": "2027-01-01T13:20:00.000-05:00",
       "price": {
-        "summary": "adult $9 / youth $7",
-        "amount_cents": 900,
+        "summary": "$7 admission (see RecDesk)",
+        "amount_cents": 700,
         "currency": "USD",
         "is_free": false
       },
-      "raw_label": "FUN SKATE - ALL AGES",
-      "source_url": "https://www.churchillrink.org/event/show/591588902",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
-    },
-    {
-      "id": "churchill-rink-durham-2026-12-31T150000000-0500-stick_puck-drop_in",
-      "rink_id": "churchill-rink-durham",
-      "activity": "stick_puck",
-      "subtype": "drop_in",
-      "starts_at": "2026-12-31T15:00:00.000-05:00",
-      "ends_at": "2026-12-31T23:45:00.000-05:00",
-      "price": {
-        "summary": "$10 admission",
-        "amount_cents": 1000,
-        "currency": "USD",
-        "is_free": false
-      },
-      "raw_label": "CLOSED FOR NEW YEARS EVE",
-      "source_url": "https://www.churchillrink.org/event/show/591588109",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00",
-      "confidence": "high"
+      "raw_label": "Public Ice Skating",
+      "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
+      "confidence": "high",
+      "id": "rochester-arena-2027-01-01T120000000-0500-public_skate-recreational",
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5132,7 +3872,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-02T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5150,7 +3890,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-02T180000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5168,7 +3908,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-03T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5186,7 +3926,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-05T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5204,7 +3944,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-06T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5222,7 +3962,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-07T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5240,7 +3980,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-09T130000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5258,7 +3998,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-10T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5276,7 +4016,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-12T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5294,7 +4034,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-13T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5312,7 +4052,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-14T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5330,7 +4070,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-16T163000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5348,7 +4088,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-17T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5366,7 +4106,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-19T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5384,7 +4124,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-20T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5402,7 +4142,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-21T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5420,7 +4160,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-23T130000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5438,7 +4178,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-24T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5456,7 +4196,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-26T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5474,7 +4214,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-27T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5492,7 +4232,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-28T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5510,7 +4250,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-30T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5528,7 +4268,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-01-31T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5546,7 +4286,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-02T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5564,7 +4304,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-03T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5582,7 +4322,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-04T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5600,7 +4340,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-06T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5618,7 +4358,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-07T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5636,7 +4376,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-09T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5654,7 +4394,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-10T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5672,7 +4412,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-11T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5690,7 +4430,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-13T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5708,7 +4448,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-13T190000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5726,7 +4466,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-14T123000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5744,7 +4484,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-16T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5762,7 +4502,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-17T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5780,7 +4520,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-18T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5798,7 +4538,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-23T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5816,7 +4556,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-24T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5834,7 +4574,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-02-25T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5852,7 +4592,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-03-02T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5870,7 +4610,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-03-03T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5888,7 +4628,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-03-04T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5906,7 +4646,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-03-09T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5924,7 +4664,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-03-10T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5942,7 +4682,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-03-11T120000000-0500-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5960,7 +4700,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-03-16T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5978,7 +4718,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-03-17T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     },
     {
       "rink_id": "rochester-arena",
@@ -5996,7 +4736,7 @@
       "source_url": "https://rochesterrec.recdesk.com/Community/Program/Detail?programId=2479",
       "confidence": "high",
       "id": "rochester-arena-2027-03-18T120000000-0400-public_skate-recreational",
-      "fetched_at": "2026-12-02T04:42:56.723-05:00"
+      "fetched_at": "2026-12-03T09:05:12.925-05:00"
     }
   ]
 }
