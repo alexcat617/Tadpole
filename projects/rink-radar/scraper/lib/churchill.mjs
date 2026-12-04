@@ -6,7 +6,11 @@ import {
   dedupeChurchillSessions,
   shouldSkipChurchillTitle,
 } from './churchill-shared.mjs';
-import { discoverChurchillOverflowDayUrls, fetchChurchillHtml } from './churchill-fetch.mjs';
+import {
+  discoverChurchillOverflowDayUrls,
+  fetchChurchillCalendarHtml,
+  fetchChurchillHtml,
+} from './churchill-fetch.mjs';
 /** SportsEngine often emits wrong fixed offsets; keep wall clock in America/New_York. */
 function churchillWallClockInEastern(isoTitle) {
   const parsed = DateTime.fromISO(isoTitle, { setZone: true });
@@ -75,7 +79,7 @@ export function parseChurchillCalendarHtml(html, rinkId, pageUrl) {
  * @param {string} rinkId
  */
 export async function scrapeChurchillCalendar(pageUrl, rinkId) {
-  const html = await fetchChurchillHtml(pageUrl);
+  const html = await fetchChurchillCalendarHtml(pageUrl);
   let sessions = parseChurchillCalendarHtml(html, rinkId, pageUrl);
 
   const dayUrls = discoverChurchillOverflowDayUrls(html, pageUrl);
