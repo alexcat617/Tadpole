@@ -282,12 +282,16 @@ async function scrapeChurchill(rink) {
   const calendarUrl =
     rink.schedule_sources?.find((s) => s.kind === 'html')?.url ??
     rink.schedule_sources?.[0]?.url;
+  let calendarError = null;
+  let calendarSessionCount = 0;
   if (calendarUrl) {
     try {
       const calendarRows = await scrapeChurchillCalendar(calendarUrl, rink.id);
+      calendarSessionCount = calendarRows.length;
       rows = dedupeChurchillSessions([...rows, ...calendarRows]);
     } catch (err) {
-      console.warn(`[${rink.id}] calendar HTML failed:`, err?.message ?? err);
+      calendarError = String(err?.message ?? err);
+      console.warn(`[${rink.id}] calendar HTML failed:`, calendarError);
     }
   }
 
@@ -321,6 +325,13 @@ async function scrapeChurchill(rink) {
     ok: true,
     session_count: count,
     ...(feedUrl ? { rss_feed: feedUrl } : {}),
+    ...(calendarError
+      ? {
+          calendar_error: calendarError,
+          warning:
+            'Churchill calendar HTML unavailable; schedule may be incomplete (RSS-only subset).',
+        }
+      : { calendar_session_count: calendarSessionCount }),
   };
 }
 

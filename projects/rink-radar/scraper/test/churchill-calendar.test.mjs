@@ -5,7 +5,10 @@ import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import { parseChurchillCalendarHtml } from '../lib/churchill.mjs';
 import { churchillSessionSubtype } from '../lib/churchill-shared.mjs';
-import { discoverChurchillOverflowDayUrls } from '../lib/churchill-fetch.mjs';
+import {
+  churchillCalendarFallbackUrls,
+  discoverChurchillOverflowDayUrls,
+} from '../lib/churchill-fetch.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const fixtures = path.join(__dirname, 'fixtures');
@@ -69,6 +72,14 @@ test('day view includes overflow sessions hidden in month grid', () => {
   assert.ok(
     oct16.some((s) => s.activity === 'stick_puck' && s.subtype === 'all_ages' && /POND HOCKEY/i.test(s.raw_label)),
   );
+});
+
+test('builds calendar fallback URLs from the public schedule page slug', () => {
+  const urls = churchillCalendarFallbackUrls(monthUrl);
+  assert.ok(
+    urls.some((u) => u.includes('/event/change_month/1430862-live-public-skating-hockey-schedule?')),
+  );
+  assert.ok(urls.some((u) => u.includes('/event/1430862/')));
 });
 
 test('discover overflow day URLs from month HTML', () => {
