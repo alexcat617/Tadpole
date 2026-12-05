@@ -1396,6 +1396,21 @@
   color: #3730a3;
 }
 
+.session-badge--skate_teen {
+  background: #ffedd5;
+  color: #9a3412;
+}
+
+.session-badge--skate_family {
+  background: var(--rr-stick-parent-bg);
+  color: var(--rr-stick-parent-fg);
+}
+
+.session-badge--skate_all_ages {
+  background: var(--rr-stick-all-ages-bg);
+  color: var(--rr-stick-all-ages-fg);
+}
+
 /* Stick & puck session badges — cool palette, 4.5:1+ text contrast */
 .session-badge--stick_adult {
   background: var(--rr-stick-adult-bg);

@@ -44,8 +44,14 @@ export function classifyChurchillActivity(title, tagsText = '') {
  * @param {string} rawLabel
  */
 export function churchillSessionSubtype(activity, rawLabel) {
-  if (activity === 'public_skate') return 'recreational';
   const t = rawLabel.toUpperCase();
+  if (activity === 'public_skate') {
+    if (/\bTEEN\b/.test(t)) return 'teen_skate';
+    if (/\bFAMILY\b/.test(t)) return 'family_skate';
+    if (/\bALL AGES\b/.test(t)) return 'all_ages';
+    if (/\bPUBLIC SKATING\b/.test(t)) return 'all_ages';
+    return 'recreational';
+  }
   if (/PICK\s*-?\s*UP/.test(t)) return 'adult_stick';
   if (/8TH\s*GRADE\s*&\s*BELOW/.test(t)) return 'grade_8_and_below';
   if (/HS\s*&\s*OLDER/.test(t)) return 'hs_and_older';
