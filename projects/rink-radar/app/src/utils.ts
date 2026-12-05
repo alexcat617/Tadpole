@@ -98,6 +98,9 @@ export type SessionScanBadge = {
   variant:
     | 'recreational'
     | 'instructional'
+    | 'skate_teen'
+    | 'skate_family'
+    | 'skate_all_ages'
     | 'stick_adult'
     | 'stick_youth'
     | 'stick_parent'
@@ -115,6 +118,12 @@ export function sessionScanBadge(
   if (subtype === 'recreational') {
     return { label: 'Recreational', variant: 'recreational' };
   }
+  if (subtype === 'teen_skate') {
+    return { label: 'Teen fun skate', variant: 'skate_teen' };
+  }
+  if (subtype === 'family_skate') {
+    return { label: 'Family fun skate', variant: 'skate_family' };
+  }
   if (subtype === 'instructional') {
     return { label: 'Instructional', variant: 'instructional' };
   }
@@ -126,6 +135,14 @@ export function sessionScanBadge(
     return { label, variant: 'stick_adult' };
   }
   if (subtype === 'all_ages') {
+    if (
+      rinkId === 'churchill-rink-durham' &&
+      rawLabel &&
+      /\bFUN SKATE\b/i.test(rawLabel) &&
+      /\bALL AGES\b/i.test(rawLabel)
+    ) {
+      return { label: 'All ages fun skate', variant: 'skate_all_ages' };
+    }
     return { label: 'All ages', variant: 'stick_all_ages' };
   }
   if (subtype === 'grade_8_and_below') {

@@ -31,6 +31,16 @@ test('churchill stick subtypes reflect grade splits in schedule titles', () => {
   );
 });
 
+test('churchill fun skate subtypes reflect age splits in schedule titles', () => {
+  assert.equal(churchillSessionSubtype('public_skate', 'FUN SKATE - TEEN'), 'teen_skate');
+  assert.equal(churchillSessionSubtype('public_skate', 'FUN SKATE - FAMILY'), 'family_skate');
+  assert.equal(
+    churchillSessionSubtype('public_skate', 'FUN SKATE - ALL AGES - SEE NOTE!'),
+    'all_ages',
+  );
+  assert.equal(churchillSessionSubtype('public_skate', 'PUBLIC SKATING'), 'all_ages');
+});
+
 test('month calendar parses Oct 14 sessions from vevent blocks', () => {
   const html = fs.readFileSync(path.join(fixtures, 'churchill-public-sample.html'), 'utf8');
   const sessions = parseChurchillCalendarHtml(html, rinkId, monthUrl);
@@ -46,7 +56,12 @@ test('month calendar parses Oct 14 sessions from vevent blocks', () => {
     ),
   );
   assert.ok(
-    oct14.some((s) => s.activity === 'public_skate' && /PUBLIC SKATING/i.test(s.raw_label)),
+    oct14.some(
+      (s) =>
+        s.activity === 'public_skate' &&
+        s.subtype === 'all_ages' &&
+        /PUBLIC SKATING/i.test(s.raw_label),
+    ),
   );
   assert.ok(
     oct14.some((s) => s.activity === 'stick_puck' && /SPLIT ICE/i.test(s.raw_label)),
@@ -67,7 +82,12 @@ test('day view includes overflow sessions hidden in month grid', () => {
 
   assert.equal(oct16.length, 6);
   assert.ok(
-    oct16.some((s) => s.starts_at.includes('T20:00:00') && /FUN SKATE - TEEN/i.test(s.raw_label)),
+    oct16.some(
+      (s) =>
+        s.starts_at.includes('T20:00:00') &&
+        s.subtype === 'teen_skate' &&
+        /FUN SKATE - TEEN/i.test(s.raw_label),
+    ),
   );
   assert.ok(
     oct16.some((s) => s.activity === 'stick_puck' && s.subtype === 'all_ages' && /POND HOCKEY/i.test(s.raw_label)),

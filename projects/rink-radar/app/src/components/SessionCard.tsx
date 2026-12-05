@@ -83,7 +83,7 @@ export function SessionCard({ session, rink, isExpanded, onToggle, onShare }: Se
               rel="noreferrer"
             >
               <ExternalLinkIcon className="session-action-icon" />
-              View Schedule
+              View official calendar
             </a>
           </p>
           <p className="session-share-row">
