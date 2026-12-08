@@ -2,7 +2,7 @@
   "team_label": "UNH Wildcats men's hockey",
   "season_label": "2026–27",
   "season_slug": "20262027",
-  "generated_at": "2026-12-06T14:38:39.379-05:00",
+  "generated_at": "2026-12-07T20:43:10.298-05:00",
   "source_url": "https://unhwildcats.com/sports/mens-ice-hockey/schedule/text",
   "games": [
     {
@@ -176,20 +176,20 @@
       "tv_networks": []
     },
     {
-      "id": "2026-12-11T19:00:00.000-05:00-providence",
+      "id": "2026-12-11T19:00:00.000-05:00-2-providence",
       "starts_at": "2026-12-11T19:00:00.000-05:00",
-      "opponent_abbr": "PROV",
-      "opponent_name": "Providence",
+      "opponent_abbr": "#2 P",
+      "opponent_name": "#2 Providence",
       "is_home": false,
       "venue": "Providence, R.I. (Schneider Arena)",
       "game_state": "FUT",
       "tv_networks": []
     },
     {
-      "id": "2026-12-13T15:00:00.000-05:00-dartmouth",
+      "id": "2026-12-13T15:00:00.000-05:00-5-dartmouth",
       "starts_at": "2026-12-13T15:00:00.000-05:00",
-      "opponent_abbr": "DART",
-      "opponent_name": "Dartmouth",
+      "opponent_abbr": "#5 D",
+      "opponent_name": "#5 Dartmouth",
       "is_home": false,
       "venue": "Hanover, N.H. (Thompson Arena)",
       "game_state": "FUT",
