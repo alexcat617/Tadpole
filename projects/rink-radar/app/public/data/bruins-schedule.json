@@ -1,7 +1,7 @@
 {
   "season_label": "2026–27",
   "season_slug": "20262027",
-  "generated_at": "2026-12-08T17:45:28.726-05:00",
+  "generated_at": "2026-12-09T20:55:05.896-05:00",
   "source_url": "https://www.nhl.com/bruins/schedule",
   "games": [
     {
@@ -404,7 +404,7 @@
       "opponent_name": "Panthers",
       "is_home": false,
       "venue": "Amerant Bank Arena",
-      "game_state": "FUT",
+      "game_state": "OFF",
       "tv_networks": [
         "NESN"
       ]
