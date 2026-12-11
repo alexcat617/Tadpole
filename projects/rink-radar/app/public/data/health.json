@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:55:02.993-05:00",
+  "generated_at": "2026-12-10T23:57:45.650-05:00",
   "rinks": {
     "dover-arena": {
       "ok": true,
@@ -17,13 +17,13 @@
     },
     "churchill-rink-durham": {
       "ok": true,
-      "session_count": 83,
+      "session_count": 84,
       "rss_feed": "https://www.churchillrink.org/event_rss_feed?tags=1428237,1439579,1439831",
-      "calendar_session_count": 83
+      "calendar_session_count": 84
     },
     "rochester-arena": {
       "ok": true,
-      "session_count": 125
+      "session_count": 126
     }
   }
 }

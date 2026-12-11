@@ -1,7 +1,7 @@
 {
   "season_label": "2026–27",
   "season_slug": "20262027",
-  "generated_at": "2026-12-09T20:55:05.896-05:00",
+  "generated_at": "2026-12-10T23:57:49.239-05:00",
   "source_url": "https://www.nhl.com/bruins/schedule",
   "games": [
     {
@@ -416,7 +416,7 @@
       "opponent_name": "Lightning",
       "is_home": false,
       "venue": "Benchmark International Arena",
-      "game_state": "FUT",
+      "game_state": "OFF",
       "tv_networks": [
         "NESN"
       ]
