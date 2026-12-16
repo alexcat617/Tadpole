@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:05:57.898-05:00",
+  "generated_at": "2026-12-16T00:22:22.551-05:00",
   "rinks": {
     "dover-arena": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "rochester-arena": {
       "ok": true,
-      "session_count": 126
+      "session_count": 127
     }
   }
 }
