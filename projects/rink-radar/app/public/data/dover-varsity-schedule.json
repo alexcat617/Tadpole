@@ -2,7 +2,7 @@
   "team_label": "Dover varsity hockey",
   "season_label": "2026–27",
   "season_slug": "20262027",
-  "generated_at": "2026-12-16T00:22:27.228-05:00",
+  "generated_at": "2026-12-16T15:32:53.050-05:00",
   "source_url": "https://arbiterlive.com/Teams/Schedule/8855637?activeEntityId=6087",
   "source_urls": {
     "boys": "https://arbiterlive.com/Teams/Schedule/8855637?activeEntityId=6087",
@@ -437,7 +437,7 @@
         },
         {
           "id": "girls-102488780",
-          "starts_at": "2027-02-03T20:00:00.000-05:00",
+          "starts_at": "2027-02-03T19:30:00.000-05:00",
           "opponent_abbr": "EHS",
           "opponent_name": "Exeter High School",
           "is_home": false,
@@ -870,7 +870,7 @@
     },
     {
       "id": "girls-102488780",
-      "starts_at": "2027-02-03T20:00:00.000-05:00",
+      "starts_at": "2027-02-03T19:30:00.000-05:00",
       "opponent_abbr": "EHS",
       "opponent_name": "Exeter High School",
       "is_home": false,
