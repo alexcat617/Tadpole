@@ -2,7 +2,7 @@
   "team_label": "Dover varsity hockey",
   "season_label": "2026–27",
   "season_slug": "20262027",
-  "generated_at": "2026-12-16T15:32:53.050-05:00",
+  "generated_at": "2026-12-17T12:25:56.252-05:00",
   "source_url": "https://arbiterlive.com/Teams/Schedule/8855637?activeEntityId=6087",
   "source_urls": {
     "boys": "https://arbiterlive.com/Teams/Schedule/8855637?activeEntityId=6087",
@@ -96,7 +96,7 @@
           "opponent_name": "Londonderry High School",
           "is_home": true,
           "venue": "Dover Ice Arena Dover Ice Arena",
-          "game_state": "FUT",
+          "game_state": "FINAL",
           "tv_networks": [],
           "squad": "boys"
         },
@@ -194,7 +194,7 @@
           "opponent_abbr": "KHS",
           "opponent_name": "Keene High School",
           "is_home": true,
-          "venue": "Dover Ice Arena Dover Ice Arena",
+          "venue": "Dover Holt",
           "game_state": "FUT",
           "tv_networks": [],
           "squad": "boys"
@@ -310,7 +310,7 @@
           "opponent_name": "Bishop Guertin High School",
           "is_home": true,
           "venue": "Dover Ice Arena Dover Ice Arena - Foster Rink",
-          "game_state": "FUT",
+          "game_state": "FINAL",
           "tv_networks": [],
           "squad": "girls"
         },
@@ -397,7 +397,7 @@
           "opponent_abbr": "OR",
           "opponent_name": "Oyster River-Portsmouth",
           "is_home": true,
-          "venue": "Dover Ice Arena Dover Ice Arena - Foster Rink",
+          "venue": "Dover Foster",
           "game_state": "FUT",
           "tv_networks": [],
           "squad": "girls"
@@ -600,7 +600,7 @@
       "opponent_name": "Bishop Guertin High School",
       "is_home": true,
       "venue": "Dover Ice Arena Dover Ice Arena - Foster Rink",
-      "game_state": "FUT",
+      "game_state": "FINAL",
       "tv_networks": [],
       "squad": "girls"
     },
@@ -611,7 +611,7 @@
       "opponent_name": "Londonderry High School",
       "is_home": true,
       "venue": "Dover Ice Arena Dover Ice Arena",
-      "game_state": "FUT",
+      "game_state": "FINAL",
       "tv_networks": [],
       "squad": "boys"
     },
@@ -786,7 +786,7 @@
       "opponent_abbr": "KHS",
       "opponent_name": "Keene High School",
       "is_home": true,
-      "venue": "Dover Ice Arena Dover Ice Arena",
+      "venue": "Dover Holt",
       "game_state": "FUT",
       "tv_networks": [],
       "squad": "boys"
@@ -797,7 +797,7 @@
       "opponent_abbr": "OR",
       "opponent_name": "Oyster River-Portsmouth",
       "is_home": true,
-      "venue": "Dover Ice Arena Dover Ice Arena - Foster Rink",
+      "venue": "Dover Foster",
       "game_state": "FUT",
       "tv_networks": [],
       "squad": "girls"
