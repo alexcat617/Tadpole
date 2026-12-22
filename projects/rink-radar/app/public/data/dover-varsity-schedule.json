@@ -2,7 +2,7 @@
   "team_label": "Dover varsity hockey",
   "season_label": "2026–27",
   "season_slug": "20262027",
-  "generated_at": "2026-12-21T15:33:10.773-05:00",
+  "generated_at": "2026-12-22T13:28:36.930-05:00",
   "source_url": "https://arbiterlive.com/Teams/Schedule/8855637?activeEntityId=6087",
   "source_urls": {
     "boys": "https://arbiterlive.com/Teams/Schedule/8855637?activeEntityId=6087",
@@ -124,7 +124,7 @@
         },
         {
           "id": "boys-102201632",
-          "starts_at": "2027-01-02T17:45:00.000-05:00",
+          "starts_at": "2027-01-02T17:40:00.000-05:00",
           "opponent_abbr": "PA",
           "opponent_name": "Pinkerton Academy",
           "is_home": false,
@@ -332,13 +332,13 @@
           "opponent_name": "Oyster River-Portsmouth",
           "is_home": false,
           "venue": "The Whittemore Center @ UNH The Whittemore Center @ UNH",
-          "game_state": "FUT",
+          "game_state": "FINAL",
           "tv_networks": [],
           "squad": "girls"
         },
         {
           "id": "girls-106269853",
-          "starts_at": "2026-12-28T15:30:00.000-05:00",
+          "starts_at": "2026-12-28T15:00:00.000-05:00",
           "opponent_abbr": "JG",
           "opponent_name": "Jamboree GV",
           "is_home": true,
@@ -419,7 +419,7 @@
           "opponent_abbr": "PA",
           "opponent_name": "Pinkerton Academy",
           "is_home": false,
-          "venue": "Delta Dental Ice Arena Grappone-Frew Rink",
+          "venue": "Delta Dental Ice Arena South Rink",
           "game_state": "FUT",
           "tv_networks": [],
           "squad": "girls"
@@ -666,7 +666,7 @@
       "opponent_name": "Oyster River-Portsmouth",
       "is_home": false,
       "venue": "The Whittemore Center @ UNH The Whittemore Center @ UNH",
-      "game_state": "FUT",
+      "game_state": "FINAL",
       "tv_networks": [],
       "squad": "girls"
     },
@@ -683,7 +683,7 @@
     },
     {
       "id": "girls-106269853",
-      "starts_at": "2026-12-28T15:30:00.000-05:00",
+      "starts_at": "2026-12-28T15:00:00.000-05:00",
       "opponent_abbr": "JG",
       "opponent_name": "Jamboree GV",
       "is_home": true,
@@ -694,7 +694,7 @@
     },
     {
       "id": "boys-102201632",
-      "starts_at": "2027-01-02T17:45:00.000-05:00",
+      "starts_at": "2027-01-02T17:40:00.000-05:00",
       "opponent_abbr": "PA",
       "opponent_name": "Pinkerton Academy",
       "is_home": false,
@@ -841,7 +841,7 @@
       "opponent_abbr": "PA",
       "opponent_name": "Pinkerton Academy",
       "is_home": false,
-      "venue": "Delta Dental Ice Arena Grappone-Frew Rink",
+      "venue": "Delta Dental Ice Arena South Rink",
       "game_state": "FUT",
       "tv_networks": [],
       "squad": "girls"
